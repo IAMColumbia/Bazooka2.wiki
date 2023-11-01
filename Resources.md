@@ -1,5 +1,3 @@
 Resource Page 
 
 # Documentation
-
-## Tutorials
