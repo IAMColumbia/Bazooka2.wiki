@@ -1,0 +1,1 @@
+A place for the synopsis of the story // Concepts of future story beats 
