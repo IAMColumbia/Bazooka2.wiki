@@ -15,6 +15,10 @@ Place for concept art, 3D models, Any other art related items in the project
 
 ## 3D Models
 
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/d8d447a0-ecad-4164-88a6-a52a3cf19e45)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/3c5b9d33-5041-483e-951c-f6184302bbec)
+
 
 
 
