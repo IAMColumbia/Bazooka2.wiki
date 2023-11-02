@@ -1,5 +1,10 @@
 Place for concept art, 3D models, Any other art related items in the project
 
+## Mood Boards
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/43b3f708-e086-4116-a920-d6a7ffb3c6b0)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/3f4083a5-7f2c-4b37-a483-801592e31c22)
 
 
 ## Concept Art
