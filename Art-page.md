@@ -15,7 +15,7 @@ Place for concept art, 3D models, Any other art related items in the project
 
 ## 3D Models
 
-Don
+**Don Knechtal**
 
 ![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/2ba9e122-5d35-4828-8f2d-7e72033ce46b)
 
@@ -36,7 +36,7 @@ Don
 * https://columbiacollege.sharepoint.com/:v:/s/GameStudio23-24section02/ETi-aFSvcfRCg4xrsIBCBn0BljlAbAZa2OdxsUEXEA6JRg?e=x3hews
 * https://columbiacollege.sharepoint.com/:v:/s/GameStudio23-24section02/ETi-aFSvcfRCg4xrsIBCBn0BljlAbAZa2OdxsUEXEA6JRg?e=rB6rqx
 
-Jose
+**Jose Palencia**
 
 ![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/3b1dd54c-3a8f-4f36-90da-ec3b84b44dd4)
 
