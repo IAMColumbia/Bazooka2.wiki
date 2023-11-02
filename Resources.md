@@ -10,4 +10,6 @@ https://www.youtube.com/watch?v=keVozyJAIUM&list=PL-05SQhI5rIaX0Mlt0LHBc4QpJx5Kt
 
 https://blog.theknightsofunity.com/implementing-minimap-unity/
 
+https://www.youtube.com/watch?v=xj3Wm1EclAw&list=PL-05SQhI5rIZszELEnlWowy0L0nskmcF0&index=1
+
 
