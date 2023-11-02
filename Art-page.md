@@ -15,10 +15,32 @@ Place for concept art, 3D models, Any other art related items in the project
 
 ## 3D Models
 
-![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/d8d447a0-ecad-4164-88a6-a52a3cf19e45)
+Don
 
-![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/3c5b9d33-5041-483e-951c-f6184302bbec)
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/2ba9e122-5d35-4828-8f2d-7e72033ce46b)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/cc8f5827-2dba-4530-8bb6-a159c0d6af54)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/f3938a22-2534-42e5-b35c-d340c360897b)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/b6f9dc1b-506f-4550-bb0e-7950e8f8e5cf)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/f97f033c-0d91-484d-b2e3-8c79332015c6)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/4f9f1be1-ec4e-4a4e-81fb-82e0f425bf57)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/f036361e-9016-414f-8d7b-3f09d5f3a74a)
 
 
 
+* https://columbiacollege.sharepoint.com/:v:/s/GameStudio23-24section02/ETi-aFSvcfRCg4xrsIBCBn0BljlAbAZa2OdxsUEXEA6JRg?e=x3hews
+* https://columbiacollege.sharepoint.com/:v:/s/GameStudio23-24section02/ETi-aFSvcfRCg4xrsIBCBn0BljlAbAZa2OdxsUEXEA6JRg?e=rB6rqx
+
+Jose
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/3b1dd54c-3a8f-4f36-90da-ec3b84b44dd4)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/d14184ff-ba3f-42b6-9b22-41d21531a09d)
+
+![image](https://github.com/TheKnechtion/Bazooka2/assets/74630988/250fd63b-f089-41cf-8f81-321c6a977fa8)
 
